@@ -1,0 +1,14 @@
+# Environment variables
+.env
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local RAG data
+chroma_db/
+cloned_repos/

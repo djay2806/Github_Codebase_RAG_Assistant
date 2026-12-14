@@ -2,7 +2,7 @@
 
 A beginner-friendly **Phase 1** GitHub Codebase RAG Assistant built with **LangChain**, **Google Gemini**, **ChromaDB**, and **Streamlit**.
 
-## Features (Phase 1)
+## Features
 1. Enter any public GitHub repository URL.
 2. Shallow-clone the repository locally.
 3. Extract `.py` source files.

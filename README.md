@@ -1,6 +1,6 @@
 # GitHub Codebase RAG Assistant
 
-A beginner-friendly **Phase 1** GitHub Codebase RAG Assistant built with **LangChain**, **Google Gemini**, **ChromaDB**, and **Streamlit**.
+A beginner-friendly GitHub Codebase RAG Assistant built with **LangChain**, **Google Gemini**, **ChromaDB**, and **Streamlit**.
 
 ## Features
 1. Enter any public GitHub repository URL.
